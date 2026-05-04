@@ -1,0 +1,29 @@
+/* src/components/Contact/Contact.css */
+.contact {
+  padding: 60px 20px;
+  background-color: #282c34; /* Arrière-plan ghaame9 */
+  color: white;
+  text-align: center;
+}
+
+.contact h2 {
+  margin-bottom: 30px;
+  border-bottom: 2px solid #61dafb;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+.contact p {
+  margin: 15px 0;
+  font-size: 1.1rem;
+}
+
+.contact a {
+  color: #61dafb;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
